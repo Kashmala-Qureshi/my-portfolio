@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashmala Qureshi | Web Developer</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Link CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Star Background -->
+    <canvas id="star-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">KQ.</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <header id="home">
+            <div class="hero-text">
+                <p class="greeting">Hello World, I am</p>
+                <h1>Kashmala <span class="highlight">Qureshi</span></h1>
+                <h2>I am a <span class="typed-text"></span><span class="cursor-blink">&nbsp;</span></h2>
+                <p class="hero-desc">I build interactive, unique, and high-performance web experiences. Turning your ideas into digital reality with modern technologies.</p>
+                <a href="#projects" class="btn">Explore My Work</a>
+            </div>
+            <div class="hero-avatar">
+                <img src="./img/Adobe Express - file.png" alt="3D Coder Girl">
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="scroll-anim">
+            <h2 class="section-title">About Me</h2>
+            <p>I am a passionate Web Developer with a strong focus on UI/UX design and modern front-end technologies. I don't just write code; I craft digital experiences. Whether it's a sleek portfolio, a complex web application, or an e-commerce platform, I bring innovation and creativity to every project.</p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="scroll-anim">
+            <h2 class="section-title">My Tech Stack</h2>
+            <div class="skills-grid">
+                <div class="skill-box"><i class="fab fa-html5" style="color: #e34f26;"></i> HTML5</div>
+                <div class="skill-box"><i class="fab fa-css3-alt" style="color: #1572b6;"></i> CSS3 / Tailwind</div>
+                <div class="skill-box"><i class="fab fa-js" style="color: #f7df1e;"></i> JavaScript</div>
+                <div class="skill-box"><i class="fab fa-react" style="color: #61dafb;"></i> React.js</div>
+                <div class="skill-box"><i class="fab fa-node-js" style="color: #339933;"></i> Node.js</div>
+                <div class="skill-box"><i class="fab fa-git-alt" style="color: #f05032;"></i> GitHub</div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="scroll-anim">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div>
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-stack online store with seamless payment integration, dynamic cart, and modern UI.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="./img/Organic Website.jpg" class="project-btn demo"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="./img/Organic Website.jpg" class="project-btn git"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+                <!-- Add more project cards here if We needed -->
+            </div>
+        </section>
+
+        <!-- Contact Section with Form -->
+        <section id="contact" class="scroll-anim">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p>Currently open for new opportunities and freelance projects. Whether you have a question or just want to say hi, my inbox is always open!</p>
+                    <div class="social-links">
+                        <a href="mailto:KashmalaQureshi206@gmail.com" class="social-btn email me" title="Email"><i class="fas fa-envelope"></i></a>
+                        <a href="https://github.com/yourusername" target="_blank" class="social-btn github" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/kashmala-qureshi-4061343aa" target="_blank" class="social-btn linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <!-- NEW: Contact Form -->
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </div>
+   <!-- Glassmorphism Footer Section -->
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <p> <span class="gradient-text">2026 Kashmala Qureshi</span>. All Rights Reserved.</p>
+            <p class="made-with">Built with <i class="fas fa-heart"></i> &amp; Passion</p>
+        </div>
+    </footer>
+
+    <!-- Link JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
