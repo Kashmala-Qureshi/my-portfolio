@@ -15,19 +15,6 @@ window.addEventListener('mousemove', (e) => {
     }, { duration: 150, fill: "forwards" });
 });
 
-document.querySelectorAll('a, button, input, textarea, .skill-box').forEach(el => {
-    el.addEventListener('mouseenter', () => {
-        cursorOutline.style.width = '60px';
-        cursorOutline.style.height = '60px';
-        cursorOutline.style.background = 'rgba(0, 243, 255, 0.1)';
-    });
-    el.addEventListener('mouseleave', () => {
-        cursorOutline.style.width = '40px';
-        cursorOutline.style.height = '40px';
-        cursorOutline.style.background = 'transparent';
-    });
-});
-
 // 2. Typing Effect
 const typedTextSpan = document.querySelector(".typed-text");
 const textArray = ["Creative Developer", "UI/UX Enthusiast", "Problem Solver"];
@@ -71,12 +58,6 @@ function initStars() {
     }
 }
 
-let mouseX = 0; let mouseY = 0;
-window.addEventListener('mousemove', (e) => {
-    mouseX = (e.clientX - width / 2) * 0.05;
-    mouseY = (e.clientY - height / 2) * 0.05;
-});
-
 function animateStars() {
     ctx.clearRect(0, 0, width, height);
     ctx.fillStyle = '#ffffff';
@@ -85,10 +66,7 @@ function animateStars() {
         ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
         ctx.fill();
         star.y -= star.speed;
-        star.x -= mouseX * 0.05;
         if (star.y < 0) star.y = height;
-        if (star.x < 0) star.x = width;
-        if (star.x > width) star.x = 0;
     });
     requestAnimationFrame(animateStars);
 }
@@ -103,19 +81,13 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.1 });
 document.querySelectorAll('.scroll-anim').forEach((el) => observer.observe(el));
 
-// 5. Contact Form Submit Event
+// 5. Form Submit
 document.getElementById('contactForm').addEventListener('submit', function(e) {
-    e.preventDefault(); // Prevents page reload
+    e.preventDefault();
     const btn = document.querySelector('.submit-btn');
     btn.innerHTML = 'Sent Successfully! <i class="fas fa-check"></i>';
-    btn.style.background = '#00f3ff';
-    btn.style.color = '#000';
-    
-    // Reset form after 3 seconds
     setTimeout(() => {
         this.reset();
         btn.innerHTML = 'Send Message <i class="fas fa-paper-plane"></i>';
-        btn.style.background = 'rgba(255, 255, 255, 0.03)';
-        btn.style.color = 'white';
     }, 3000);
 });
